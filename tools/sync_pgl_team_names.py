@@ -10,6 +10,7 @@ from urllib.parse import urljoin
 from fetch_pgl_logos import ID_MAP, ROOT, SOURCE_PAGE, fetch
 
 DARK_LOGOS = {"mongolz", "liquid", "spirit", "thieves"}
+SHORT_OVERRIDES = {"liquid": "TL"}
 
 
 def official_teams() -> dict[str, dict[str, str]]:
@@ -41,6 +42,7 @@ def main() -> None:
 
     for pgl_key, local_id in ID_MAP.items():
         official = teams[pgl_key]
+        official["short"] = SHORT_OVERRIDES.get(local_id, official["short"])
         by_id[local_id]["team"] = official["name"]
         by_id[local_id]["short"] = official["short"]
         pattern = re.compile(

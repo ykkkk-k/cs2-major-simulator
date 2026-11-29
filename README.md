@@ -1,6 +1,6 @@
 # Major 模拟器 · CS2 Major 赛程 / Pick'Em 工具
 
-一个纯本地、离线可用的 CS2 Major 瑞士轮推演与 Pick'Em 工具。内置 PGL Major Singapore 2026 的 32 队数据，队名、缩写和队标以 PGL 官网为准。
+一个纯本地、离线可用的 CS2 Major 瑞士轮推演与 Pick'Em 工具。内置 PGL Major Singapore 2026 的 32 队数据，队名、缩写和队标按赛事常见写法整理。
 
 ![瑞士轮赛程与 Pick'Em 运行界面](docs/screenshot.png)
 
