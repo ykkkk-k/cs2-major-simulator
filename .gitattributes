@@ -1,0 +1,4 @@
+﻿* text=auto eol=lf
+
+# 构建产物：单文件 HTML，作为可直接下载的成品提交
+dist/*.html linguist-generated=true

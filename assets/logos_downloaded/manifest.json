@@ -1,0 +1,162 @@
+[
+  {
+    "id": "wildcard",
+    "original": "wildcard.png",
+    "dark": false
+  },
+  {
+    "id": "nip",
+    "original": "nip.avif",
+    "dark": true
+  },
+  {
+    "id": "falcons",
+    "original": "falcons.avif",
+    "dark": false
+  },
+  {
+    "id": "heroic",
+    "original": "heroic.avif",
+    "dark": false
+  },
+  {
+    "id": "nemiga",
+    "original": "nemiga.png",
+    "dark": false
+  },
+  {
+    "id": "astralis",
+    "original": "astralis.svg",
+    "dark": false
+  },
+  {
+    "id": "navi",
+    "original": "navi.svg",
+    "dark": false
+  },
+  {
+    "id": "imperial",
+    "original": "imperial.png",
+    "dark": false
+  },
+  {
+    "id": "mongolz",
+    "original": "mongolz.png",
+    "dark": false
+  },
+  {
+    "id": "lynnvision",
+    "original": "lynnvision.avif",
+    "dark": false
+  },
+  {
+    "id": "chinggis",
+    "original": "chinggis.avif",
+    "dark": false
+  },
+  {
+    "id": "flyquest",
+    "original": "flyquest.avif",
+    "dark": false
+  },
+  {
+    "id": "betboom",
+    "original": "betboom.avif",
+    "dark": false
+  },
+  {
+    "id": "mouz",
+    "original": "mouz.svg",
+    "dark": false
+  },
+  {
+    "id": "9z",
+    "original": "9z.png",
+    "dark": false
+  },
+  {
+    "id": "liquid",
+    "original": "liquid.svg",
+    "dark": false
+  },
+  {
+    "id": "parivision",
+    "original": "parivision.avif",
+    "dark": false
+  },
+  {
+    "id": "furia",
+    "original": "furia.svg",
+    "dark": false
+  },
+  {
+    "id": "bcgame",
+    "original": "bcgame.avif",
+    "dark": false
+  },
+  {
+    "id": "vitality",
+    "original": "vitality.avif",
+    "dark": true
+  },
+  {
+    "id": "faze",
+    "original": "faze.png",
+    "dark": false
+  },
+  {
+    "id": "fut",
+    "original": "fut.avif",
+    "dark": true
+  },
+  {
+    "id": "thieves",
+    "original": "thieves.png",
+    "dark": true
+  },
+  {
+    "id": "legacy",
+    "original": "legacy.avif",
+    "dark": false
+  },
+  {
+    "id": "mibr",
+    "original": "mibr.png",
+    "dark": true
+  },
+  {
+    "id": "spirit",
+    "original": "spirit.avif",
+    "dark": true
+  },
+  {
+    "id": "eternalfire",
+    "original": "eternalfire.avif",
+    "dark": false
+  },
+  {
+    "id": "dendele",
+    "original": "dendele.png",
+    "dark": false
+  },
+  {
+    "id": "aurora",
+    "original": "aurora.avif",
+    "dark": false
+  },
+  {
+    "id": "m80",
+    "original": "m80.avif",
+    "dark": false
+  },
+  {
+    "id": "onewin",
+    "original": "onewin.avif",
+    "dark": false
+  },
+  {
+    "id": "g2",
+    "original": "g2.png",
+    "dark": false
+  }
+]

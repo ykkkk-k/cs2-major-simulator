@@ -1,0 +1,10 @@
+node_modules/
+release/
+tmp/
+tmp_*
+shots/
+shots-*
+.shots*/
+*.log
+.DS_Store
+Thumbs.db
