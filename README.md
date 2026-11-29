@@ -31,13 +31,11 @@
 
 ## 使用
 
-直接用 Chrome 或 Edge 打开：
+Windows x64 桌面版：解压 Release ZIP，双击 `Major-Simulator.exe`，并保留同目录下的运行文件。
 
-```text
-dist/CS-Major-模拟器.html
-```
+离线单文件版：直接用 Chrome 或 Edge 打开 `dist/CS-Major-模拟器.html`。
 
-无需安装依赖或连接网络。
+两种方式都无需安装依赖或连接网络。
 
 ## 赛制实现
 
@@ -60,7 +58,14 @@ dist/CS-Major-模拟器.html
 
 ## 开发
 
-此发行目录包含已构建的单文件界面，可直接用浏览器打开，未附带应用构建源码与自动测试文件。`tools/` 包含队标获取、队名同步、处理、内嵌和校验脚本。
+仓库包含单文件界面、Electron 桌面入口和维护脚本。构建 Windows x64 桌面版：
+
+```bash
+npm install
+npm run build:win
+```
+
+构建结果位于 `release/Major-Simulator-win32-x64/`。
 
 ### 目录结构
 
@@ -72,7 +77,7 @@ dist/CS-Major-模拟器.html
 │  ├─ credits.json           队标来源与队名缩写
 │  └─ CREDITS.md             队标素材说明
 ├─ docs/                     运行截图
-├─ tools/                    队标与队名维护脚本
+├─ tools/                    队标维护与 Windows 构建脚本
 ├─ dist/                     可直接使用的单文件界面
 └─ THIRD_PARTY.md            第三方资料与许可范围
 ```
