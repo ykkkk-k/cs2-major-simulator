@@ -114,6 +114,7 @@ def main() -> None:
             {
                 "id": local_id,
                 "team": teams[pgl_key]["name"],
+                "short": teams[pgl_key]["tag"],
                 "path": f"assets/logos_pgl/{local_id}.png",
                 "originalPath": original_relative,
                 "sourcePage": SOURCE_PAGE,

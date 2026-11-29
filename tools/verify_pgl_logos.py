@@ -45,8 +45,24 @@ def main() -> None:
         payload = base64.b64decode(embedded[item["id"]][len(prefix):])
         assert payload == (ROOT / item["path"]).read_bytes(), item["id"]
 
+    for item in credits:
+        team_match = re.search(
+            r"\{ id: '" + re.escape(item["id"]) +
+            r"',\s+name: '([^']*)',\s+short: '([^']*)'", html
+        )
+        assert team_match, f"Missing team definition: {item['id']}"
+        assert team_match.group(1) == item["team"], f"Wrong display name: {item['id']}"
+        assert team_match.group(2) == item["short"], f"Wrong abbreviation: {item['id']}"
+
+    meta_match = re.search(r"window\.TEAM_LOGO_META = (\{.*?\});", html, re.DOTALL)
+    assert meta_match, "Missing TEAM_LOGO_META"
+    expected_meta = {key: {"dark": True} for key in ("liquid", "mongolz", "spirit", "thieves")}
+    assert json.loads(meta_match.group(1)) == expected_meta, "Outdated logo metadata"
+
+    for legacy in ("logos_downloaded", "logos_v2", "logos_src"):
+        assert not (ROOT / "assets" / legacy).exists(), f"Legacy directory still exists: {legacy}"
     assert (ROOT / "THIRD_PARTY.md").is_file()
-    print("Verified: 32 official sources, 32 original hashes, 32 RGBA PNGs, 32 exact HTML embeds")
+    print("Verified: 32 official sources, hashes, PNGs, HTML embeds, official names and abbreviations")
 
 
 if __name__ == "__main__":

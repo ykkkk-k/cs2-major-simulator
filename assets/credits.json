@@ -9,7 +9,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "14df164fdd720ce7757c7a5bda1d97355bcca7e868b9538ff2b15a5e20b578c4"
+    "sha256": "14df164fdd720ce7757c7a5bda1d97355bcca7e868b9538ff2b15a5e20b578c4",
+    "short": "WC"
   },
   {
     "id": "nip",
@@ -21,7 +22,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "93185f4066de0bed5a3a72ddefc393a0c98db5d3b6e81762602eef601ff9965f"
+    "sha256": "93185f4066de0bed5a3a72ddefc393a0c98db5d3b6e81762602eef601ff9965f",
+    "short": "NIP"
   },
   {
     "id": "falcons",
@@ -33,7 +35,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "eff6f06ce9ca4003f397cb3d3ff027b3c721858cabf39c6b1305bce9f34dde2f"
+    "sha256": "eff6f06ce9ca4003f397cb3d3ff027b3c721858cabf39c6b1305bce9f34dde2f",
+    "short": "FLC"
   },
   {
     "id": "heroic",
@@ -45,7 +48,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "ae401655fd98adb62bcab5ce8162b4dd2cbec336fa8fa82fc8fc6235acbc6e65"
+    "sha256": "ae401655fd98adb62bcab5ce8162b4dd2cbec336fa8fa82fc8fc6235acbc6e65",
+    "short": "HER"
   },
   {
     "id": "nemiga",
@@ -57,7 +61,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "0e9793eb38d6c1874e87f1ec05e9c749ea0acad956888a55b83939a0fcd3cd55"
+    "sha256": "0e9793eb38d6c1874e87f1ec05e9c749ea0acad956888a55b83939a0fcd3cd55",
+    "short": "NEM"
   },
   {
     "id": "astralis",
@@ -69,7 +74,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "64b9682ad0799fe866ede54485d21d40b2a20e5d2af3b27ae067d1de42fd132b"
+    "sha256": "64b9682ad0799fe866ede54485d21d40b2a20e5d2af3b27ae067d1de42fd132b",
+    "short": "AST"
   },
   {
     "id": "navi",
@@ -81,7 +87,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "49b34eacaf491728d864fffbfd60fd497ffb9fb9cdc67913238f9e7d0ef92e9f"
+    "sha256": "49b34eacaf491728d864fffbfd60fd497ffb9fb9cdc67913238f9e7d0ef92e9f",
+    "short": "NAVI"
   },
   {
     "id": "imperial",
@@ -93,7 +100,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "fee85bd90b4eaa4bf84825990e4ceb81a64c54c430fab5a90f39e029eb992628"
+    "sha256": "fee85bd90b4eaa4bf84825990e4ceb81a64c54c430fab5a90f39e029eb992628",
+    "short": "IMP"
   },
   {
     "id": "mongolz",
@@ -105,7 +113,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "333ea53d8f15b7b980e12d3e216e4e01ca28c35b8bb8f1de8e59c0ca5dd64f8c"
+    "sha256": "333ea53d8f15b7b980e12d3e216e4e01ca28c35b8bb8f1de8e59c0ca5dd64f8c",
+    "short": "MGLZ"
   },
   {
     "id": "lynnvision",
@@ -117,7 +126,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "1eb6c2ffb34ee2e2f05a506133fc86477c5d87504940c0b859d1effd5c47b838"
+    "sha256": "1eb6c2ffb34ee2e2f05a506133fc86477c5d87504940c0b859d1effd5c47b838",
+    "short": "LVG"
   },
   {
     "id": "chinggis",
@@ -129,7 +139,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "d5c389e15647116776245b876632762e34966972284426c05961626452151cfd"
+    "sha256": "d5c389e15647116776245b876632762e34966972284426c05961626452151cfd",
+    "short": "CW"
   },
   {
     "id": "flyquest",
@@ -141,7 +152,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "a714723347252a783745950a4c19cf43ea5ec1e8cfdea1658962b379f658c412"
+    "sha256": "a714723347252a783745950a4c19cf43ea5ec1e8cfdea1658962b379f658c412",
+    "short": "FLY"
   },
   {
     "id": "betboom",
@@ -153,7 +165,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "793a903226b81f69611aa7cbb21a0c5f812c46d8f27c5ecd23ef8e6977c20b95"
+    "sha256": "793a903226b81f69611aa7cbb21a0c5f812c46d8f27c5ecd23ef8e6977c20b95",
+    "short": "BB"
   },
   {
     "id": "mouz",
@@ -165,7 +178,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "db20fc76a959fa834c0c4b32049edcd46ab9336a823270b8bce4e7b9be98cf41"
+    "sha256": "db20fc76a959fa834c0c4b32049edcd46ab9336a823270b8bce4e7b9be98cf41",
+    "short": "MOUZ"
   },
   {
     "id": "9z",
@@ -177,7 +191,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "4608efbd8f53ca999d3902f5cc71e6f0be64ddde2972cf4b6c2f80e74cd1461a"
+    "sha256": "4608efbd8f53ca999d3902f5cc71e6f0be64ddde2972cf4b6c2f80e74cd1461a",
+    "short": "9Z"
   },
   {
     "id": "liquid",
@@ -189,7 +204,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "8d596511c315f3b68c658c9bf2e2b7e8f5582ba9f006a233f8b0b3b48d31143f"
+    "sha256": "8d596511c315f3b68c658c9bf2e2b7e8f5582ba9f006a233f8b0b3b48d31143f",
+    "short": "LIQ"
   },
   {
     "id": "parivision",
@@ -201,7 +217,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "5488232020963ea2e00833b64184434a38590eef6dc01177fb97aae240e57789"
+    "sha256": "5488232020963ea2e00833b64184434a38590eef6dc01177fb97aae240e57789",
+    "short": "PVI"
   },
   {
     "id": "furia",
@@ -213,7 +230,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "0d4d20f82e2a6716f9ee6f500f29ecaed6f5e73d6fdf83d2da8d3d16f4657b15"
+    "sha256": "0d4d20f82e2a6716f9ee6f500f29ecaed6f5e73d6fdf83d2da8d3d16f4657b15",
+    "short": "FUR"
   },
   {
     "id": "bcgame",
@@ -225,7 +243,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "0406043c1baea31426ad41746f150923b63d5249566d6b35ba5d423373f02a20"
+    "sha256": "0406043c1baea31426ad41746f150923b63d5249566d6b35ba5d423373f02a20",
+    "short": "GOSH"
   },
   {
     "id": "vitality",
@@ -237,7 +256,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "5ecfb0929960334d701b008d6eb73c12358452331d25f7f0aef24d986507f103"
+    "sha256": "5ecfb0929960334d701b008d6eb73c12358452331d25f7f0aef24d986507f103",
+    "short": "VIT"
   },
   {
     "id": "faze",
@@ -249,7 +269,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "5ff6e744792ca7292dfa93407f50f81852dd4d6ffb33af77a3230be911f8cde0"
+    "sha256": "5ff6e744792ca7292dfa93407f50f81852dd4d6ffb33af77a3230be911f8cde0",
+    "short": "FAZE"
   },
   {
     "id": "fut",
@@ -261,7 +282,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "ed6c90f5157e4393c62a45724de6132378ff8b0dfb67671c6188f30ecc6c011b"
+    "sha256": "ed6c90f5157e4393c62a45724de6132378ff8b0dfb67671c6188f30ecc6c011b",
+    "short": "FUT"
   },
   {
     "id": "thieves",
@@ -273,7 +295,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "e3f7e56af4b4db177afee2786108d08ccdb9d95295f168a13c6da1bfdde67ad4"
+    "sha256": "e3f7e56af4b4db177afee2786108d08ccdb9d95295f168a13c6da1bfdde67ad4",
+    "short": "100T"
   },
   {
     "id": "legacy",
@@ -285,7 +308,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "800ef0dffc5fd477e2be25f36952aac16e9c38383120b70d87a4cfc4e908538a"
+    "sha256": "800ef0dffc5fd477e2be25f36952aac16e9c38383120b70d87a4cfc4e908538a",
+    "short": "LEG"
   },
   {
     "id": "mibr",
@@ -297,7 +321,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "d22b4e73a0b4b7a71ad31d12efa4a45e7f9a15bd8402562158355e0a42c8ae32"
+    "sha256": "d22b4e73a0b4b7a71ad31d12efa4a45e7f9a15bd8402562158355e0a42c8ae32",
+    "short": "MIBR"
   },
   {
     "id": "spirit",
@@ -309,7 +334,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "75a61ede11d518de3c8a9997e08c4855465edcea6475e959dc3c8e7cffa9e716"
+    "sha256": "75a61ede11d518de3c8a9997e08c4855465edcea6475e959dc3c8e7cffa9e716",
+    "short": "SPI"
   },
   {
     "id": "eternalfire",
@@ -321,7 +347,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "2321d4712a06c0f541025fbc623affe34ca7866d36dd1a98c47e352573f77fd0"
+    "sha256": "2321d4712a06c0f541025fbc623affe34ca7866d36dd1a98c47e352573f77fd0",
+    "short": "EF"
   },
   {
     "id": "dendele",
@@ -333,7 +360,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "ee05aa20ed3fcd8485377d0d2b6db521f26108afff0e27670414bff63bd5012b"
+    "sha256": "ee05aa20ed3fcd8485377d0d2b6db521f26108afff0e27670414bff63bd5012b",
+    "short": "DEN"
   },
   {
     "id": "aurora",
@@ -345,7 +373,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "9a4d0fb9fe5a648df5388c2cdb3a58f55035246348ddd839b2a884ba30afb6cf"
+    "sha256": "9a4d0fb9fe5a648df5388c2cdb3a58f55035246348ddd839b2a884ba30afb6cf",
+    "short": "AUR"
   },
   {
     "id": "m80",
@@ -357,7 +386,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "6f5cfcb1ee296c07da762e65a653c3195db56c2022456aa6084b9b6f84604f63"
+    "sha256": "6f5cfcb1ee296c07da762e65a653c3195db56c2022456aa6084b9b6f84604f63",
+    "short": "M80"
   },
   {
     "id": "onewin",
@@ -369,7 +399,8 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "8a6be12e7d922280b010573db378a2489142ea89cedee0917d9bdaed29b31814"
+    "sha256": "8a6be12e7d922280b010573db378a2489142ea89cedee0917d9bdaed29b31814",
+    "short": "ONE"
   },
   {
     "id": "g2",
@@ -381,6 +412,7 @@
     "art": "PGL 新加坡 Major 2026 官网队标",
     "retrievedAt": "2026-11-29",
     "processing": "保留原设计与透明通道，裁切透明边缘，等比缩放并居中到 192 × 192 透明 PNG",
-    "sha256": "9318b639e3166c49dd7515be79c04722cf22800c197d2b5cf4c36ab2d4e481ac"
+    "sha256": "9318b639e3166c49dd7515be79c04722cf22800c197d2b5cf4c36ab2d4e481ac",
+    "short": "G2"
   }
 ]

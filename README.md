@@ -78,11 +78,8 @@ node build.mjs
 ├─ assets/
 │  ├─ logos_pgl/             当前使用的 PGL 官网透明 PNG
 │  │  └─ original/           PGL 官网原始 SVG / WebP
-│  ├─ logos_downloaded/      历史归档：用户原始素材
-│  ├─ logos_v2/              历史归档：旧版透明 PNG
-│  ├─ logos_src/             历史归档：旧版素材
-│  ├─ credits.json           当前 32 张队标的逐图来源
-│  └─ CREDITS.md             当前与历史素材说明
+│  ├─ credits.json           32 张队标的来源与官方队名缩写
+│  └─ CREDITS.md             队标素材说明
 ├─ tools/                    队标获取、处理与内嵌脚本
 ├─ dist/                     可直接使用的单文件界面
 └─ THIRD_PARTY.md            第三方资料与许可范围
