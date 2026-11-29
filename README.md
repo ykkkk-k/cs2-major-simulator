@@ -63,25 +63,31 @@ node build.mjs
 - 赛制：Valve Major Supplemental Rulebook（2026 版），经 PGL / HLTV 公告与社区整理交叉验证。
 - 队伍与种子：2026-11-03 Valve 全球 VRS 排名（仅用于确定阶段种子与自动判定顺序，不参与任何实力评分）。
 - 赛果快照：2026-11-26 抓取，Stage 1 第 1–3 轮全部 + 第 4 轮已结束场次。
-- 队标：当前版本 32 张队标来自用户下载的素材，原网站未知；原始文件按队伍名归档在 `assets/logos_downloaded/`，统一处理后的 192 × 192 透明 PNG 位于 `assets/logos_v2/`，全部内嵌，离线可用。历史来源与处理说明见 `assets/CREDITS.md`。
+- 队标：当前版本 32 张队标直接取自 [PGL Major Singapore 2026 官网](https://www.pglesports.com/cs2/pgl-major-singapore-2026/)。官网 SVG / WebP 原图归档在 `assets/logos_pgl/original/`，统一处理后的 192 × 192 透明 PNG 位于 `assets/logos_pgl/`，全部内嵌，离线可用。
+- 逐图来源：每张队标的原始图片直链、处理说明和 SHA-256 见 `assets/credits.json`；素材说明见 `assets/CREDITS.md`，许可边界见 `THIRD_PARTY.md`。
 - 本工具与 Valve / PGL / HLTV 无任何关联。队伍名称与队标为各战队所有者的商标，仅用于识别队伍。数据仅供参考，不保证实时准确。
 
 ## 开发
 
-此发行目录包含已构建的单文件界面，可直接用浏览器打开。当前未附带构建源码与自动测试文件。
+此发行目录包含已构建的单文件界面，可直接用浏览器打开。当前未附带应用构建源码与自动测试文件；`tools/` 仅包含队标获取、处理、内嵌和校验脚本。
 
 ### 目录结构
 
 ```
 ├─ electron/                 桌面应用入口
 ├─ assets/
-│  ├─ logos_downloaded/      用户原始素材，按队伍名归档
-│  ├─ logos_v2/              统一处理后的透明 PNG
-│  ├─ logos_src/             历史版本素材
+│  ├─ logos_pgl/             当前使用的 PGL 官网透明 PNG
+│  │  └─ original/           PGL 官网原始 SVG / WebP
+│  ├─ logos_downloaded/      历史归档：用户原始素材
+│  ├─ logos_v2/              历史归档：旧版透明 PNG
+│  ├─ logos_src/             历史归档：旧版素材
+│  ├─ credits.json           当前 32 张队标的逐图来源
 │  └─ CREDITS.md             当前与历史素材说明
-└─ dist/                     可直接使用的单文件界面
+├─ tools/                    队标获取、处理与内嵌脚本
+├─ dist/                     可直接使用的单文件界面
+└─ THIRD_PARTY.md            第三方资料与许可范围
 ```
 
 ## License
 
-[MIT](LICENSE)
+原创程序、脚本和技术文档采用 [MIT](LICENSE)。第三方队标、商标和外部资料不适用本项目的 MIT 许可，具体见 [THIRD_PARTY](THIRD_PARTY.md)。
