@@ -1,17 +1,17 @@
 # 队标素材来源
 
-## 当前版本：PGL 官方队标
+## PGL 队标
 
-当前应用的 32 张队标均在 2026-11-29 直接下载自 PGL Major Singapore 2026 官方赛事页面：
+应用的 32 张队标均在 2026-11-29 下载自 PGL Major Singapore 2026 赛事页面：
 
 https://www.pglesports.com/cs2/pgl-major-singapore-2026/
 
-- 官网原始 SVG / WebP：`assets/logos_pgl/original/`
-- 统一处理后的 192 × 192 透明 PNG：`assets/logos_pgl/`
+- 原始 SVG / WebP：`assets/logos_pgl/original/`
+- 处理后的 192 × 192 透明 PNG：`assets/logos_pgl/`
 - 逐图清单：`assets/credits.json`
 - 单文件界面：`dist/CS-Major-模拟器.html`，内嵌处理后的 PNG，离线可用
 
-逐图清单记录项目内部 ID、PGL 官方队伍名称、官方缩写、原图路径、处理后路径、来源页面、原始图片直链、下载日期、处理方式和原图 SHA-256。
+逐图清单记录项目内部 ID、队伍名称、缩写、原图路径、处理后路径、来源页面、原始图片直链、下载日期、处理方式和原图 SHA-256。
 
 界面的队伍名称和缩写以清单中的 `team`、`short` 为准，例如 GOSH / GOSH、The One / ONE、PVISION / PVI、The MongolZ / MGLZ、Lynn Vision Gaming / LVG。内部 ID 为兼容已有存档保持稳定，不作为界面显示名称。
 
